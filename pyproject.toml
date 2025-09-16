@@ -1,0 +1,12 @@
+[project]
+name = "ecommerce-project-version2-practice"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["."]  
+include = ["prod_assistant*"]
+exclude = ["data*", "static*", "ecommerce*", "templates*"]
